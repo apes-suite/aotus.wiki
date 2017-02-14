@@ -1,0 +1,1 @@
+This is a git mirror of the Aotus project. The main project repository lives in Mercurial at https://bitbucket.org/apesteam/aotus.
